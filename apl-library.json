@@ -1,0 +1,20 @@
+{
+  "name": "version_parser",
+  "package": "version_parser",
+  "version": "1.0.0",
+  "title": "مكتبة version_parser — مكتبة version_parser للغة APL للغة APL",
+  "description": "مكتبة version_parser للغة APL. كلمات عربية للغة APL تلف حزمة version_parser.",
+  "entry": "version_parser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "version_parser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "version_parser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-version_parser"
+}

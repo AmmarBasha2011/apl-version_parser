@@ -3,7 +3,7 @@
  "package": "version_parser",
  "version": "1.0.0",
  "title": "مكتبة version_parser للغة APL",
- "description": "مكتبة version_parser للغة APL. كلمات عربية للغة APL تلف حزمة version_parser.",
+ "description": "تحليل أرقام الإصدارات الدلالية ومقارنتها بأسماء عربية: الأجزاء والترتيب.",
  "entry": "version_parser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
